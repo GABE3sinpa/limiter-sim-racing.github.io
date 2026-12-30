@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>News | Limiter Sim Racing</title>
+<meta name="description" content="Headlines, announcements and team updates from Limiter Sim Racing.">
+<meta name="theme-color" content="#08090a">
+<meta property="og:title" content="News | Limiter Sim Racing">
+<meta property="og:description" content="Headlines, announcements and team updates from Limiter Sim Racing.">
+<meta property="og:image" content="https://limiter-sim-racing.github.io/assets/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" href="assets/favicon-32.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-news="" data-bar="0">
+<a class="skip" href="#main">Skip to content</a>
+<div class="newsbar" id="newsbar" hidden></div>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="Limiter Sim Racing home"><img src="assets/logo.png" alt="Limiter Sim Racing"></a>
+    <button class="menu-btn" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav class="nav" id="nav" aria-label="Main"><a href="index.html">Home</a><a href="news.html" aria-current="page">News</a><a href="nascar.html">NASCAR Cup</a><a href="about.html">About</a><a href="drivers.html">Drivers</a><a href="events.html">Events</a></nav>
+  </div>
+</header>
+<main id="main">
+<section class="page-head"><div class="wrap"><h1>News</h1><p class="lead">Headlines, announcements and team updates from Limiter Sim Racing.</p></div></section>
+<section class="section"><div class="wrap">
+  
+  <div class="news-grid" id="news-grid"><a class="news-card" data-cat="Announcement" href="news/limiter-to-compete-in-e-24-hours-of-le-mans/"><div class="thumb"><img src="assets/img/wide-front-night.jpg" alt="The Limiter Ford Mustang racing at night" loading="lazy"></div><div class="news-body"><p class="news-meta"><span class="cat">Announcement</span><time datetime="2026-12-07">December 7, 2026</time></p><h2>Limiter Sim Racing to compete in the e-24 Hours of Le Mans</h2><p class="ex">The team is entering the E-World Endurance Championship 24 Hours of Le Mans, June 2 to 6, adding a round-the-clock endurance race to the Limiter calendar.</p></div></a></div>
+  <p class="empty" id="news-empty" hidden>No stories in this category yet.</p>
+</div></section>
+<script>
+(function(){
+  var chips=document.getElementById('chips'); if(!chips)return;
+  var cards=document.querySelectorAll('.news-card'),empty=document.getElementById('news-empty');
+  chips.addEventListener('click',function(e){
+    var b=e.target.closest('button'); if(!b)return;
+    chips.querySelectorAll('button').forEach(function(x){x.setAttribute('aria-pressed',x===b?'true':'false')});
+    var c=b.dataset.cat,n=0;
+    cards.forEach(function(k){var show=c==='All'||k.dataset.cat===c;k.hidden=!show;if(show)n++});
+    empty.hidden=n>0;
+  });
+})();
+</script>
+</main>
+<footer class="site-footer">
+  <div class="partners"><div class="wrap">
+    <h2>Partners</h2>
+    <div class="partner-row"><img src="assets/partners/ford-racing.png" alt="Ford Racing" loading="lazy"><img src="assets/partners/moza-racing.png" alt="MOZA Racing" loading="lazy"><img src="assets/partners/heineken-0-0.png" alt="Heineken 0.0" loading="lazy"><img src="assets/partners/omp.png" alt="OMP" loading="lazy"></div>
+  </div></div>
+  <div class="wrap foot">
+    <span>© 2026 Limiter Sim Racing · Raising hell since 2025</span>
+    <div class="social" aria-label="Follow us"><a href="https://www.instagram.com/limitersimracing/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg><span>Instagram</span></a><a href="https://www.tiktok.com/@limitersimracing" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M16.6 5.82A4.28 4.28 0 0 1 15.54 3h-3.09v12.4a2.59 2.59 0 0 1-2.59 2.5c-1.42 0-2.6-1.16-2.6-2.6 0-1.72 1.66-3.01 3.37-2.48V9.66c-3.45-.46-6.47 2.22-6.47 5.64 0 3.33 2.76 5.7 5.69 5.7 3.14 0 5.69-2.55 5.69-5.7V9.01a7.35 7.35 0 0 0 4.3 1.38V7.3s-1.88.09-3.24-1.48z"/></svg><span>TikTok</span></a><a href="mailto:contactlimitersimracing@gmail.com"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><span>Email</span></a></div>
+    <nav aria-label="Footer"><a href="index.html">Home</a><a href="news.html">News</a><a href="nascar.html">NASCAR Cup</a><a href="about.html">About</a><a href="drivers.html">Drivers</a><a href="events.html">Events</a><a href="partner.html">Partner with us</a></nav>
+  </div>
+<div class="wrap legal"><p>Limiter Sim Racing is an independent sim racing team. It is not affiliated with or endorsed by NASCAR, iRacing, IMSA or the FIA World Endurance Championship. Brand names and logos shown belong to their respective owners.</p></div>
+</footer>
+<script src="news.js"></script>
+<script src="news-view.js"></script>
+<script>
+const b=document.querySelector('.menu-btn'),n=document.getElementById('nav');
+b.addEventListener('click',()=>{const o=n.classList.toggle('open');b.setAttribute('aria-expanded',o)});
+</script>
+</body>
+</html>
