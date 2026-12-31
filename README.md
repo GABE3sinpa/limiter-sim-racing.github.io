@@ -46,5 +46,45 @@ Inside text you can use **bold**, *italic* and [links](https://example.com).
 
 ## Partner logos
 
-Logos live in `assets/partners/`. `3m.png`, `goodyear.png` and `sunoco.png` are placeholders.
-To use the real ones, save a white logo on a transparent background (PNG) with the same file name over the placeholder. Nothing else needs to change.
+Logos live in `assets/partners/` as white PNGs on transparent backgrounds. To change one, save the new file over the old one with the same name.
+
+## Settings (`config.js`)
+
+Paste a link into `config.js` and the matching feature switches on across the whole site:
+a "Watch live" button (`liveUrl`), Discord, YouTube and Twitch links in the footer, form delivery
+(`formEndpoint`, a free Formspree link) and private visitor stats (`goatcounter`).
+
+## Race results
+
+Add a file to `content/results/` named `YYYY-MM-DD-short-title.md`, then run `python3 build.py`:
+
+```
+---
+race: Daytona 500
+date: 2027-03-07
+start: 12
+finish: 5
+laps_led: 8
+incidents: 2
+excerpt: One sentence summary.
+image: assets/img/wide-side-day.jpg
+imageAlt: Describe the image
+---
+
+Write the race report here.
+```
+
+`race` and `date` must match the calendar row in `season.js` exactly. The calendar then fills in the start and finish
+and links to the result page.
+
+## Videos in stories
+
+On its own line in a news story or result: `[video: https://www.youtube.com/watch?v=VIDEOID]` or a TikTok video link.
+
+## Garage (setups and paints)
+
+Edit `garage.js`. Setups need a buy link (Gumroad, Stripe Payment Link or Ko-fi) and paints need a download link.
+
+## Calendar file
+
+`limiter-2027-schedule.ics` is rebuilt from `season.js` every time you run `python3 build.py`.

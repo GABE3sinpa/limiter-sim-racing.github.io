@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gallery | Limiter Sim Racing</title>
+<meta name="description" content="Photos of the No. 21 Limiter Ford Mustang in the 2027 e-NASCAR Cup Series Championship.">
+<meta name="theme-color" content="#08090a">
+<meta property="og:title" content="Gallery | Limiter Sim Racing">
+<meta property="og:description" content="Photos of the No. 21 Limiter Ford Mustang in the 2027 e-NASCAR Cup Series Championship.">
+<meta property="og:image" content="https://limiter-sim-racing.github.io/assets/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" href="assets/favicon-32.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-news="" data-bar="1">
+<a class="skip" href="#main">Skip to content</a>
+<div class="newsbar" id="newsbar" hidden></div>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="Limiter Sim Racing home"><img src="assets/logo.png" alt="Limiter Sim Racing"></a>
+    <button class="menu-btn" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav class="nav" id="nav" aria-label="Main"><a href="index.html">Home</a><a href="news.html">News</a><a href="nascar.html">NASCAR Cup</a><a href="about.html">About</a><a href="drivers.html">Drivers</a><a href="events.html">Events</a><a href="garage.html">Garage</a></nav>
+  </div>
+</header>
+<main id="main">
+<section class="page-head"><div class="wrap"><h1>Gallery</h1><p class="lead">The No. 21 Limiter Ford Mustang. Tap a photo to enlarge it.</p></div></section>
+<section class="section"><div class="wrap"><ul class="gallery"><li><button type="button" class="g-item" data-full="assets/img/car-side-day.jpg" data-cap="Side profile" data-alt="The No. 21 Mustang in profile on a sunlit straight."><img src="assets/img/med-side-day.jpg" alt="The No. 21 Mustang in profile on a sunlit straight." loading="lazy"><span>Side profile</span></button></li><li><button type="button" class="g-item" data-full="assets/img/car-front-quarter-day.jpg" data-cap="Front quarter, daylight" data-alt="Front three-quarter view of the No. 21 Mustang in daylight."><img src="assets/img/med-front-quarter-day.jpg" alt="Front three-quarter view of the No. 21 Mustang in daylight." loading="lazy"><span>Front quarter, daylight</span></button></li><li><button type="button" class="g-item" data-full="assets/img/car-front-quarter-close.jpg" data-cap="Front quarter, close" data-alt="Close front three-quarter view showing the hood and Mustang grille."><img src="assets/img/med-front-quarter-close.jpg" alt="Close front three-quarter view showing the hood and Mustang grille." loading="lazy"><span>Front quarter, close</span></button></li><li><button type="button" class="g-item" data-full="assets/img/car-front-night.jpg" data-cap="Head-on, night" data-alt="The No. 21 Mustang head-on under the lights with another car behind."><img src="assets/img/med-front-night.jpg" alt="The No. 21 Mustang head-on under the lights with another car behind." loading="lazy"><span>Head-on, night</span></button></li><li><button type="button" class="g-item" data-full="assets/img/car-side-banking.jpg" data-cap="Through the banking" data-alt="The No. 21 Mustang at speed along the banking."><img src="assets/img/med-side-banking.jpg" alt="The No. 21 Mustang at speed along the banking." loading="lazy"><span>Through the banking</span></button></li><li><button type="button" class="g-item" data-full="assets/img/car-rear-quarter-night.jpg" data-cap="Rear quarter, night" data-alt="Rear three-quarter view of the No. 21 Mustang at night."><img src="assets/img/med-rear-quarter-night.jpg" alt="Rear three-quarter view of the No. 21 Mustang at night." loading="lazy"><span>Rear quarter, night</span></button></li><li><button type="button" class="g-item" data-full="assets/img/car-rear-night.jpg" data-cap="Rear view, night" data-alt="Rear view of the No. 21 Mustang through a corner at night."><img src="assets/img/med-rear-night.jpg" alt="Rear view of the No. 21 Mustang through a corner at night." loading="lazy"><span>Rear view, night</span></button></li></ul></div></section>
+<dialog id="lightbox" class="lightbox" aria-label="Photo viewer"><button type="button" class="lb-close" aria-label="Close">&times;</button><button type="button" class="lb-nav lb-prev" aria-label="Previous photo">&lsaquo;</button><figure><img src="" alt=""><figcaption></figcaption></figure><button type="button" class="lb-nav lb-next" aria-label="Next photo">&rsaquo;</button></dialog>
+<script>
+(function(){
+  var dlg=document.getElementById('lightbox'),img=dlg.querySelector('img'),cap=dlg.querySelector('figcaption'),items=[].slice.call(document.querySelectorAll('.g-item')),i=0;
+  function show(n){i=(n+items.length)%items.length;var b=items[i];img.src=b.dataset.full;img.alt=b.dataset.alt;cap.textContent=b.dataset.cap}
+  items.forEach(function(b,n){b.addEventListener('click',function(){show(n);dlg.showModal()})});
+  dlg.querySelector('.lb-close').addEventListener('click',function(){dlg.close()});
+  dlg.querySelector('.lb-prev').addEventListener('click',function(){show(i-1)});
+  dlg.querySelector('.lb-next').addEventListener('click',function(){show(i+1)});
+  dlg.addEventListener('click',function(e){if(e.target===dlg)dlg.close()});
+  document.addEventListener('keydown',function(e){if(!dlg.open)return;if(e.key==='ArrowLeft')show(i-1);if(e.key==='ArrowRight')show(i+1)});
+})();
+</script>
+</main>
+<footer class="site-footer">
+  <div class="partners"><div class="wrap">
+    <h2>Partners</h2>
+    <div class="partner-row"><img src="assets/partners/ford-racing.png" alt="Ford Racing" loading="lazy"><img src="assets/partners/moza-racing.png" alt="MOZA Racing" loading="lazy"><img src="assets/partners/heineken-0-0.png" alt="Heineken 0.0" loading="lazy"><img src="assets/partners/omp.png" alt="OMP" loading="lazy"><img src="assets/partners/3m.png" alt="3M" loading="lazy"><img src="assets/partners/goodyear.png" alt="Goodyear" loading="lazy"><img src="assets/partners/sunoco.png" alt="Sunoco" loading="lazy"></div>
+  </div></div>
+  <div class="wrap foot">
+    <span>© 2026 Limiter Sim Racing · Raising hell since 2025</span>
+    <div class="social" aria-label="Follow us"><a href="https://www.instagram.com/limitersimracing/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg><span>Instagram</span></a><a href="https://www.tiktok.com/@limitersimracing" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M16.6 5.82A4.28 4.28 0 0 1 15.54 3h-3.09v12.4a2.59 2.59 0 0 1-2.59 2.5c-1.42 0-2.6-1.16-2.6-2.6 0-1.72 1.66-3.01 3.37-2.48V9.66c-3.45-.46-6.47 2.22-6.47 5.64 0 3.33 2.76 5.7 5.69 5.7 3.14 0 5.69-2.55 5.69-5.7V9.01a7.35 7.35 0 0 0 4.3 1.38V7.3s-1.88.09-3.24-1.48z"/></svg><span>TikTok</span></a><a href="mailto:contactlimitersimracing@gmail.com"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><span>Email</span></a></div>
+    <nav aria-label="Footer"><a href="index.html">Home</a><a href="news.html">News</a><a href="nascar.html">NASCAR Cup</a><a href="about.html">About</a><a href="drivers.html">Drivers</a><a href="events.html">Events</a><a href="garage.html">Garage</a><a href="gallery.html">Gallery</a><a href="press.html">Press kit</a><a href="drive.html">Drive for Limiter</a><a href="partner.html">Partner with us</a></nav>
+  </div>
+<div class="wrap legal"><p>Limiter Sim Racing is an independent sim racing team. It is not affiliated with or endorsed by NASCAR, iRacing, IMSA or the FIA World Endurance Championship. Brand names and logos shown belong to their respective owners.</p></div>
+</footer>
+<script src="config.js"></script>
+<script src="site.js"></script>
+<script src="news.js"></script>
+<script src="news-view.js"></script>
+<script>
+const b=document.querySelector('.menu-btn'),n=document.getElementById('nav');
+b.addEventListener('click',()=>{const o=n.classList.toggle('open');b.setAttribute('aria-expanded',o)});
+</script>
+</body>
+</html>

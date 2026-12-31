@@ -49,5 +49,9 @@ window.SEASON = {
     { date: "2027-10-31", name: "Talladega", chase: true, grid: null, finish: null },
     { date: "2027-11-07", name: "Martinsville", chase: true, grid: null, finish: null },
     { date: "2027-11-20", name: "Homestead-Miami", chase: true, grid: null, finish: null },
+  ],
+  // Multi-day events shown on the home page countdown, the calendar file and the race-week banner.
+  specials: [
+    { date: "2027-06-02", end: "2027-06-06", name: "24 Hours of Le Mans", url: "lemans.html" }
   ]
 };

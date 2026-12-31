@@ -8,6 +8,14 @@
   var el = function (tag, cls, text) { var x = document.createElement(tag); if (cls) x.className = cls; if (text != null) x.textContent = text; return x; };
   var set = function (k, v) { var x = document.querySelector('[data-k="' + k + '"]'); if (x) x.textContent = v; };
 
+  var R = window.RESULTS || {};
+  E.forEach(function (e) {
+    var r = R[e.date + '|' + e.name]; if (!r) return;
+    if (!e.grid && r.start) e.grid = r.start;
+    if (!e.finish && r.finish) e.finish = r.finish;
+    e._url = r.url;
+  });
+
   var done = E.filter(function (e) { return !e.off && Number(e.finish) > 0; });
   var f = done.map(function (e) { return Number(e.finish); });
   set('races', done.length);
@@ -32,7 +40,8 @@
     if (e.off) {
       var o = el('td', 'muted', 'Off week'); o.colSpan = 3; tr.appendChild(o);
     } else {
-      var nm = el('td', null, e.name);
+      var nm = el('td');
+      if (e._url) { var lk = el('a', null, e.name); lk.href = e._url; nm.appendChild(lk); } else nm.textContent = e.name;
       if (e.chase) nm.appendChild(el('span', 'chase-tag', 'Chase'));
       if (next === e) nm.appendChild(el('span', 'now-tag', t(e) === todayStart ? 'Today' : 'Next'));
       tr.appendChild(nm);

@@ -1,0 +1,357 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Limiter Sim Racing//2027 Schedule//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Limiter Sim Racing 2027
+BEGIN:VEVENT
+UID:2027-02-28-e-nascar-cup-clash-at-daytona@limiter-sim-racing.github.io
+DTSTAMP:20261231T025022Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:e-NASCAR Cup: Clash at Daytona
+DESCRIPTION:2027 e-NASCAR Cup Series Championship. Follow Limiter Sim Racing: https://limiter-sim-racing.github.io
+URL:https://limiter-sim-racing.github.io/nascar.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-07-e-nascar-cup-daytona-500@limiter-sim-racing.github.io
+DTSTAMP:20261231T025022Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:e-NASCAR Cup: Daytona 500
+DESCRIPTION:2027 e-NASCAR Cup Series Championship. Follow Limiter Sim Racing: https://limiter-sim-racing.github.io
+URL:https://limiter-sim-racing.github.io/nascar.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-14-e-nascar-cup-echopark@limiter-sim-racing.github.io
+DTSTAMP:20261231T025022Z
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+SUMMARY:e-NASCAR Cup: EchoPark
+DESCRIPTION:2027 e-NASCAR Cup Series Championship. Follow Limiter Sim Racing: https://limiter-sim-racing.github.io
+URL:https://limiter-sim-racing.github.io/nascar.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-21-e-nascar-cup-cota@limiter-sim-racing.github.io
+DTSTAMP:20261231T025022Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:e-NASCAR Cup: COTA
+DESCRIPTION:2027 e-NASCAR Cup Series Championship. Follow Limiter Sim Racing: https://limiter-sim-racing.github.io
+URL:https://limiter-sim-racing.github.io/nascar.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-28-e-nascar-cup-phoenix@limiter-sim-racing.github.io
+DTSTAMP:20261231T025022Z
+DTSTART;VALUE=DATE:20270328
+DTEND;VALUE=DATE:20270329
+SUMMARY:e-NASCAR Cup: Phoenix
+DESCRIPTION:2027 e-NASCAR Cup Series Championship. Follow Limiter Sim Racing: https://limiter-sim-racing.github.io
+URL:https://limiter-sim-racing.github.io/nascar.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-04-04-e-nascar-cup-las-vegas@limiter-sim-racing.github.io
+DTSTAMP:20261231T025022Z
+DTSTART;VALUE=DATE:20270404
+DTEND;VALUE=DATE:20270405
+SUMMARY:e-NASCAR Cup: Las Vegas
+DESCRIPTION:2027 e-NASCAR Cup Series Championship. Follow Limiter Sim Racing: https://limiter-sim-racing.github.io
+URL:https://limiter-sim-racing.github.io/nascar.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-04-18-e-nascar-cup-darlington@limiter-sim-racing.github.io
+DTSTAMP:20261231T025022Z
+DTSTART;VALUE=DATE:20270418
+DTEND;VALUE=DATE:20270419
+SUMMARY:e-NASCAR Cup: Darlington
+DESCRIPTION:2027 e-NASCAR Cup Series Championship. Follow Limiter Sim Racing: https://limiter-sim-racing.github.io
+URL:https://limiter-sim-racing.github.io/nascar.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-04-25-e-nascar-cup-bristol@limiter-sim-racing.github.io
+DTSTAMP:20261231T025022Z
+DTSTART;VALUE=DATE:20270425
+DTEND;VALUE=DATE:20270426
+SUMMARY:e-NASCAR Cup: Bristol
+DESCRIPTION:2027 e-NASCAR Cup Series Championship. Follow Limiter Sim Racing: https://limiter-sim-racing.github.io
+URL:https://limiter-sim-racing.github.io/nascar.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-05-02-e-nascar-cup-martinsville@limiter-sim-racing.github.io
+DTSTAMP:20261231T025022Z
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270503
+SUMMARY:e-NASCAR Cup: Martinsville
+DESCRIPTION:2027 e-NASCAR Cup Series Championship. Follow Limiter Sim Racing: https://limiter-sim-racing.github.io
+URL:https://limiter-sim-racing.github.io/nascar.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-05-09-e-nascar-cup-talladega@limiter-sim-racing.github.io
+DTSTAMP:20261231T025022Z
+DTSTART;VALUE=DATE:20270509
+DTEND;VALUE=DATE:20270510
+SUMMARY:e-NASCAR Cup: Talladega
+DESCRIPTION:2027 e-NASCAR Cup Series Championship. Follow Limiter Sim Racing: https://limiter-sim-racing.github.io
+URL:https://limiter-sim-racing.github.io/nascar.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-05-16-e-nascar-cup-texas@limiter-sim-racing.github.io
+DTSTAMP:20261231T025022Z
+DTSTART;VALUE=DATE:20270516
+DTEND;VALUE=DATE:20270517
+SUMMARY:e-NASCAR Cup: Texas
+DESCRIPTION:2027 e-NASCAR Cup Series Championship. Follow Limiter Sim Racing: https://limiter-sim-racing.github.io
+URL:https://limiter-sim-racing.github.io/nascar.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-05-23-e-nascar-cup-kansas@limiter-sim-racing.github.io
+DTSTAMP:20261231T025022Z
+DTSTART;VALUE=DATE:20270523
+DTEND;VALUE=DATE:20270524
+SUMMARY:e-NASCAR Cup: Kansas
+DESCRIPTION:2027 e-NASCAR Cup Series Championship. Follow Limiter Sim Racing: https://limiter-sim-racing.github.io
+URL:https://limiter-sim-racing.github.io/nascar.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-05-30-e-nascar-cup-dover@limiter-sim-racing.github.io
+DTSTAMP:20261231T025022Z
+DTSTART;VALUE=DATE:20270530
+DTEND;VALUE=DATE:20270531
+SUMMARY:e-NASCAR Cup: Dover
+DESCRIPTION:2027 e-NASCAR Cup Series Championship. Follow Limiter Sim Racing: https://limiter-sim-racing.github.io
+URL:https://limiter-sim-racing.github.io/nascar.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-05-30-e-nascar-cup-all-star-race-at-north-wilkesboro@limiter-sim-racing.github.io
+DTSTAMP:20261231T025022Z
+DTSTART;VALUE=DATE:20270530
+DTEND;VALUE=DATE:20270531
+SUMMARY:e-NASCAR Cup: All-Star Race at North Wilkesboro
+DESCRIPTION:2027 e-NASCAR Cup Series Championship. Follow Limiter Sim Racing: https://limiter-sim-racing.github.io
+URL:https://limiter-sim-racing.github.io/nascar.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-06-06-e-nascar-cup-charlotte@limiter-sim-racing.github.io
+DTSTAMP:20261231T025022Z
+DTSTART;VALUE=DATE:20270606
+DTEND;VALUE=DATE:20270607
+SUMMARY:e-NASCAR Cup: Charlotte
+DESCRIPTION:2027 e-NASCAR Cup Series Championship. Follow Limiter Sim Racing: https://limiter-sim-racing.github.io
+URL:https://limiter-sim-racing.github.io/nascar.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-06-13-e-nascar-cup-nashville@limiter-sim-racing.github.io
+DTSTAMP:20261231T025022Z
+DTSTART;VALUE=DATE:20270613
+DTEND;VALUE=DATE:20270614
+SUMMARY:e-NASCAR Cup: Nashville
+DESCRIPTION:2027 e-NASCAR Cup Series Championship. Follow Limiter Sim Racing: https://limiter-sim-racing.github.io
+URL:https://limiter-sim-racing.github.io/nascar.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-06-20-e-nascar-cup-pocono@limiter-sim-racing.github.io
+DTSTAMP:20261231T025022Z
+DTSTART;VALUE=DATE:20270620
+DTEND;VALUE=DATE:20270621
+SUMMARY:e-NASCAR Cup: Pocono
+DESCRIPTION:2027 e-NASCAR Cup Series Championship. Follow Limiter Sim Racing: https://limiter-sim-racing.github.io
+URL:https://limiter-sim-racing.github.io/nascar.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-06-27-e-nascar-cup-michigan@limiter-sim-racing.github.io
+DTSTAMP:20261231T025022Z
+DTSTART;VALUE=DATE:20270627
+DTEND;VALUE=DATE:20270628
+SUMMARY:e-NASCAR Cup: Michigan
+DESCRIPTION:2027 e-NASCAR Cup Series Championship. Follow Limiter Sim Racing: https://limiter-sim-racing.github.io
+URL:https://limiter-sim-racing.github.io/nascar.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-07-04-e-nascar-cup-chicagoland@limiter-sim-racing.github.io
+DTSTAMP:20261231T025022Z
+DTSTART;VALUE=DATE:20270704
+DTEND;VALUE=DATE:20270705
+SUMMARY:e-NASCAR Cup: Chicagoland
+DESCRIPTION:2027 e-NASCAR Cup Series Championship. Follow Limiter Sim Racing: https://limiter-sim-racing.github.io
+URL:https://limiter-sim-racing.github.io/nascar.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-07-11-e-nascar-cup-iowa@limiter-sim-racing.github.io
+DTSTAMP:20261231T025022Z
+DTSTART;VALUE=DATE:20270711
+DTEND;VALUE=DATE:20270712
+SUMMARY:e-NASCAR Cup: Iowa
+DESCRIPTION:2027 e-NASCAR Cup Series Championship. Follow Limiter Sim Racing: https://limiter-sim-racing.github.io
+URL:https://limiter-sim-racing.github.io/nascar.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-07-18-e-nascar-cup-sonoma@limiter-sim-racing.github.io
+DTSTAMP:20261231T025022Z
+DTSTART;VALUE=DATE:20270718
+DTEND;VALUE=DATE:20270719
+SUMMARY:e-NASCAR Cup: Sonoma
+DESCRIPTION:2027 e-NASCAR Cup Series Championship. Follow Limiter Sim Racing: https://limiter-sim-racing.github.io
+URL:https://limiter-sim-racing.github.io/nascar.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-07-25-e-nascar-cup-echopark@limiter-sim-racing.github.io
+DTSTAMP:20261231T025022Z
+DTSTART;VALUE=DATE:20270725
+DTEND;VALUE=DATE:20270726
+SUMMARY:e-NASCAR Cup: EchoPark
+DESCRIPTION:2027 e-NASCAR Cup Series Championship. Follow Limiter Sim Racing: https://limiter-sim-racing.github.io
+URL:https://limiter-sim-racing.github.io/nascar.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-08-01-e-nascar-cup-indianapolis@limiter-sim-racing.github.io
+DTSTAMP:20261231T025022Z
+DTSTART;VALUE=DATE:20270801
+DTEND;VALUE=DATE:20270802
+SUMMARY:e-NASCAR Cup: Indianapolis
+DESCRIPTION:2027 e-NASCAR Cup Series Championship. Follow Limiter Sim Racing: https://limiter-sim-racing.github.io
+URL:https://limiter-sim-racing.github.io/nascar.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-08-08-e-nascar-cup-san-diego@limiter-sim-racing.github.io
+DTSTAMP:20261231T025022Z
+DTSTART;VALUE=DATE:20270808
+DTEND;VALUE=DATE:20270809
+SUMMARY:e-NASCAR Cup: San Diego
+DESCRIPTION:2027 e-NASCAR Cup Series Championship. Follow Limiter Sim Racing: https://limiter-sim-racing.github.io
+URL:https://limiter-sim-racing.github.io/nascar.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-08-21-e-nascar-cup-bristol@limiter-sim-racing.github.io
+DTSTAMP:20261231T025022Z
+DTSTART;VALUE=DATE:20270821
+DTEND;VALUE=DATE:20270822
+SUMMARY:e-NASCAR Cup: Bristol
+DESCRIPTION:2027 e-NASCAR Cup Series Championship. Follow Limiter Sim Racing: https://limiter-sim-racing.github.io
+URL:https://limiter-sim-racing.github.io/nascar.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-08-28-e-nascar-cup-wwtr@limiter-sim-racing.github.io
+DTSTAMP:20261231T025022Z
+DTSTART;VALUE=DATE:20270828
+DTEND;VALUE=DATE:20270829
+SUMMARY:e-NASCAR Cup: WWTR
+DESCRIPTION:2027 e-NASCAR Cup Series Championship. Follow Limiter Sim Racing: https://limiter-sim-racing.github.io
+URL:https://limiter-sim-racing.github.io/nascar.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-09-04-e-nascar-cup-daytona@limiter-sim-racing.github.io
+DTSTAMP:20261231T025022Z
+DTSTART;VALUE=DATE:20270904
+DTEND;VALUE=DATE:20270905
+SUMMARY:e-NASCAR Cup: Daytona
+DESCRIPTION:2027 e-NASCAR Cup Series Championship. Follow Limiter Sim Racing: https://limiter-sim-racing.github.io
+URL:https://limiter-sim-racing.github.io/nascar.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-09-11-e-nascar-cup-darlington@limiter-sim-racing.github.io
+DTSTAMP:20261231T025022Z
+DTSTART;VALUE=DATE:20270911
+DTEND;VALUE=DATE:20270912
+SUMMARY:e-NASCAR Cup: Darlington
+DESCRIPTION:2027 e-NASCAR Cup Series Championship. Follow Limiter Sim Racing: https://limiter-sim-racing.github.io
+URL:https://limiter-sim-racing.github.io/nascar.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-09-18-e-nascar-cup-richmond@limiter-sim-racing.github.io
+DTSTAMP:20261231T025022Z
+DTSTART;VALUE=DATE:20270918
+DTEND;VALUE=DATE:20270919
+SUMMARY:e-NASCAR Cup: Richmond
+DESCRIPTION:2027 e-NASCAR Cup Series Championship. Follow Limiter Sim Racing: https://limiter-sim-racing.github.io
+URL:https://limiter-sim-racing.github.io/nascar.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-09-25-e-nascar-cup-watkins-glen@limiter-sim-racing.github.io
+DTSTAMP:20261231T025022Z
+DTSTART;VALUE=DATE:20270925
+DTEND;VALUE=DATE:20270926
+SUMMARY:e-NASCAR Cup: Watkins Glen
+DESCRIPTION:2027 e-NASCAR Cup Series Championship. Follow Limiter Sim Racing: https://limiter-sim-racing.github.io
+URL:https://limiter-sim-racing.github.io/nascar.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-02-e-nascar-cup-new-hampshire@limiter-sim-racing.github.io
+DTSTAMP:20261231T025022Z
+DTSTART;VALUE=DATE:20271002
+DTEND;VALUE=DATE:20271003
+SUMMARY:e-NASCAR Cup: New Hampshire
+DESCRIPTION:2027 e-NASCAR Cup Series Championship. Follow Limiter Sim Racing: https://limiter-sim-racing.github.io
+URL:https://limiter-sim-racing.github.io/nascar.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-09-e-nascar-cup-kansas@limiter-sim-racing.github.io
+DTSTAMP:20261231T025022Z
+DTSTART;VALUE=DATE:20271009
+DTEND;VALUE=DATE:20271010
+SUMMARY:e-NASCAR Cup: Kansas
+DESCRIPTION:2027 e-NASCAR Cup Series Championship. Follow Limiter Sim Racing: https://limiter-sim-racing.github.io
+URL:https://limiter-sim-racing.github.io/nascar.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-16-e-nascar-cup-las-vegas@limiter-sim-racing.github.io
+DTSTAMP:20261231T025022Z
+DTSTART;VALUE=DATE:20271016
+DTEND;VALUE=DATE:20271017
+SUMMARY:e-NASCAR Cup: Las Vegas
+DESCRIPTION:2027 e-NASCAR Cup Series Championship. Follow Limiter Sim Racing: https://limiter-sim-racing.github.io
+URL:https://limiter-sim-racing.github.io/nascar.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-23-e-nascar-cup-charlotte@limiter-sim-racing.github.io
+DTSTAMP:20261231T025022Z
+DTSTART;VALUE=DATE:20271023
+DTEND;VALUE=DATE:20271024
+SUMMARY:e-NASCAR Cup: Charlotte
+DESCRIPTION:2027 e-NASCAR Cup Series Championship. Follow Limiter Sim Racing: https://limiter-sim-racing.github.io
+URL:https://limiter-sim-racing.github.io/nascar.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-30-e-nascar-cup-phoenix@limiter-sim-racing.github.io
+DTSTAMP:20261231T025022Z
+DTSTART;VALUE=DATE:20271030
+DTEND;VALUE=DATE:20271031
+SUMMARY:e-NASCAR Cup: Phoenix
+DESCRIPTION:2027 e-NASCAR Cup Series Championship. Follow Limiter Sim Racing: https://limiter-sim-racing.github.io
+URL:https://limiter-sim-racing.github.io/nascar.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-31-e-nascar-cup-talladega@limiter-sim-racing.github.io
+DTSTAMP:20261231T025022Z
+DTSTART;VALUE=DATE:20271031
+DTEND;VALUE=DATE:20271101
+SUMMARY:e-NASCAR Cup: Talladega
+DESCRIPTION:2027 e-NASCAR Cup Series Championship. Follow Limiter Sim Racing: https://limiter-sim-racing.github.io
+URL:https://limiter-sim-racing.github.io/nascar.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-11-07-e-nascar-cup-martinsville@limiter-sim-racing.github.io
+DTSTAMP:20261231T025022Z
+DTSTART;VALUE=DATE:20271107
+DTEND;VALUE=DATE:20271108
+SUMMARY:e-NASCAR Cup: Martinsville
+DESCRIPTION:2027 e-NASCAR Cup Series Championship. Follow Limiter Sim Racing: https://limiter-sim-racing.github.io
+URL:https://limiter-sim-racing.github.io/nascar.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-11-20-e-nascar-cup-homestead-miami@limiter-sim-racing.github.io
+DTSTAMP:20261231T025022Z
+DTSTART;VALUE=DATE:20271120
+DTEND;VALUE=DATE:20271121
+SUMMARY:e-NASCAR Cup: Homestead-Miami
+DESCRIPTION:2027 e-NASCAR Cup Series Championship. Follow Limiter Sim Racing: https://limiter-sim-racing.github.io
+URL:https://limiter-sim-racing.github.io/nascar.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-06-02-limiter-24-hours-of-le-mans@limiter-sim-racing.github.io
+DTSTAMP:20261231T025022Z
+DTSTART;VALUE=DATE:20270602
+DTEND;VALUE=DATE:20270607
+SUMMARY:Limiter: 24 Hours of Le Mans
+DESCRIPTION:Limiter Sim Racing at the 24 Hours of Le Mans. Follow along: https://limiter-sim-racing.github.io
+URL:https://limiter-sim-racing.github.io/nascar.html
+END:VEVENT
+END:VCALENDAR
